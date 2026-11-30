@@ -280,6 +280,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Tuva](https://github.com/tuva-health/tuva-core) - Open source data model, data marts and data quality tests for claims and clinical data.
 
 ### Datasets
+  * [AI Science Tracker](https://aisciencetracker.org/profiles/field-medicine.html) - Open catalog of AI-enabled medical research results, each with source paper, date and evidence level (CC BY 4.0, CSV/JSON/API).
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
 
 ### Design
