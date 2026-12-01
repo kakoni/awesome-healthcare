@@ -280,6 +280,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Tuva](https://github.com/tuva-health/tuva-core) - Open source data model, data marts and data quality tests for claims and clinical data.
 
 ### Datasets
+  * [FDA GxP Enforcement Datasets](https://github.com/opvia/fda-gxp-datasets) - CC0 CSV/JSON exports of FDA Form 483 citations, FY2026 QMSR ISO 13485 observations, 1,608 warning letters, 15,036 openFDA recalls, 100 503B facilities and 116 regulatory clauses.
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
 
 ### Design
@@ -302,6 +303,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) - Segmentation of more than 100 anatomical structures in CT and MR images.
 
 ### Compliance
+  * [Seal GxP & FDA Regulatory MCP Server](https://github.com/opvia/seal-gxp-mcp) - Open-source, zero-auth Model Context Protocol server and OpenAPI 3.1 interface for querying primary-source FDA 483, QMSR, warning letter, recall and Part 11/211/Annex 1 regulatory clauses.
   * [HealthStack](https://github.com/the-momentum/healthstack) - Terraform modules for secure and compliant healthcare infrastructure on AWS.
 
 ### Asset Management
