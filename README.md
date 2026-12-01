@@ -231,6 +231,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [OHDSI ATLAS](https://github.com/OHDSI/Atlas) - Web tool for observational research on OMOP CDM data.
 
 ### Integration
+  * [Anpheros FHIR MCP](https://github.com/anpheros/mcp-server) - MCP server for FHIR R4 health records, with a synthetic-patient sandbox and patient-consent OAuth access.
   * [FHIR Converter](https://github.com/microsoft/FHIR-Converter) - an open source project that enables conversion of health data from legacy formats to FHIR.
   * [Google HCLS Data Harmonization](https://github.com/GoogleCloudPlatform/healthcare-data-harmonization) - an engine that converts data of one structure to another
   * [LinuxForHealth HL7v2-FHIR Converter](https://github.com/LinuxForHealth/hl7v2-fhir-converter) - Converts HL7 v2 messages to FHIR resources.
