@@ -265,10 +265,13 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 ### Data
   * [Atlas BI Library](https://github.com/atlas-bi/Library) The unified report library.
   * [Cedar](https://github.com/mitre/cedar) - Open source tool for testing the strength of Electronic Clinical Quality Measure.
+  * [clinicaltrials-gov-biotech-studies-mcp](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp) - Open source MCP server for querying ClinicalTrials.gov v2 studies, sponsors, and outcomes.
   * [cTAKES](https://ctakes.apache.org/) - Natural Language Processing System for extraction of information from Electronic Medical Record clinical free-text.
   * [DHIS2](https://github.com/dhis2/dhis2-core) - Health information management platform used by national health systems.
   * [EDS_NLP](https://github.com/aphp/edsnlp) - provides a set of spaCy components to extract information from clinical notes written in French
   * [eds-scikit](https://github.com/aphp/eds-scikit) - a tool to assist data scientists working on the AP-HP's Clinical Data Warehouse. It is specifically targeted for OMOP-standardized data. 
+  * [fda-drug-device-recalls-openfda-mcp](https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp) - Open source MCP server for querying openFDA drug and medical device recalls and enforcement reports.
+  * [hospital-ratings-cms-star-ratings-mcp](https://www.mcpstamp.com/free-servers/hospital-ratings-cms-star-ratings-mcp/) - Free hosted MCP server for querying CMS Hospital Compare star ratings and quality metrics.
   * [IHRIS](https://www.ihris.org/toolkit-new/) - Health Information System for management of human resources for health.
   * [medspaCy](https://github.com/medspacy/medspacy) - Library for clinical NLP with spaCy.
   * [OpenMRS FHIR Analytics](https://github.com/google/fhir-data-pipes) - Pipeline tools for transforming OpenMRS data to FHIR-based analytics using Apache Beam.
