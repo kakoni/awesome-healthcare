@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [CDSCO SEC objections dataset](https://github.com/Blackbird2Raven/cdsco-sec-objections) - searchable dataset and CLI of India's CDSCO Subject Expert Committee clinical-trial decisions and the objections they raised, from public meeting minutes.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
