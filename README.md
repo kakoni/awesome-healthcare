@@ -280,6 +280,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Tuva](https://github.com/tuva-health/tuva-core) - Open source data model, data marts and data quality tests for claims and clinical data.
 
 ### Datasets
+  * [GLP-1 Price Index (GLP1Prices.co)](https://github.com/founden-bot/glp1-price-index) - Open CC BY 4.0 monthly dataset and keyless JSON/MCP API of US cash prices for tirzepatide and semaglutide across 500+ providers plus 2027 US payer coverage decisions.
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
 
 ### Design
