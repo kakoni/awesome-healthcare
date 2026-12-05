@@ -213,6 +213,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 ### PHR
   * [AndroidAPS](https://github.com/nightscout/AndroidAPS) - Open source automated insulin delivery system for Android.
   * [HealthLocker](https://github.com/healthlocker/healthlocker) - Elixir-based personal health record.
+  * [LabSlope MCP](https://github.com/LabSlope/labslope-mcp) - open-source MIT MCP specification and keyless public clinical biomarker calculator endpoint for US/SI unit conversion, HOMA-IR, TG/HDL, CKD-EPI eGFR, Levine PhenoAge, and longitudinal lab drift analysis (hosted endpoint; web application is Commercial Software).
   * [Loop](https://github.com/LoopKit/Loop) - Automated insulin delivery app for iOS.
   * [Nightscout](https://github.com/nightscout/cgm-remote-monitor) - Web monitor for continuous glucose monitor data.
   * [OpenHealth](https://github.com/OpenHealthForAll/open-health) - Privacy-first AI health assistant that interprets personal health data (blood tests, checkups, family history, symptoms) with local LLM support via Ollama.
