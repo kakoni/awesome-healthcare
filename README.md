@@ -146,6 +146,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [LinuxForHealth FHIR Server](https://github.com/LinuxForHealth/FHIR) - Modular Java implementation of version 4 of the HL7 FHIR specification.
   * [Medblocks UI](https://github.com/medblocks/medblocks-ui) - Web Components for rapid development of openEHR and FHIR systems.
   * [Opal](https://github.com/openhealthcare/opal) - Framework for building clinical applications.
+  * [Ovok](https://actimi.com/en/platform) - FHIR R4 backend for remote patient monitoring apps, with medical device data, alerting and SDKs, hosted in the EU (Commercial Software).
   * [ResearchKit](https://github.com/ResearchKit/ResearchKit) - Software framework that makes it easy to create apps for medical research or for other research projects.
   * [Spark](https://github.com/FirelyTeam/spark) - Public domain FHIR server developed in C#.
   * [Spezi](https://github.com/StanfordSpezi/Spezi) - Stanford framework for building interoperable digital health apps on Apple platforms.
