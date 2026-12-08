@@ -310,4 +310,5 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 ### Logistics
   * [ID3C](https://github.com/seattleflu/id3c) - Data logistics system enabling real-time genomic epidemiology.
   * [OpenBoxes](https://github.com/openboxes/openboxes) - an Open Source Inventory and Supply Chain Management System.
-  * [OpenLMIS](https://openlmis.org) - Open source, web-based, electronic logistics management information system (LMIS) software, purpose-built to manage health commodity supply chains.
+  * [OpenLMIS](https://openlmis.org) - Open source, web-based, electronic logistics management information system (LMIS) software, purpose-built to manage health commodity supply chains.  * [GLP1Prices.co Open Price & 2027 Coverage Dataset](https://github.com/founden-bot/glp1-price-index) - Daily US GLP-1 cash-pay pricing (tirzepatide, semaglutide, Zepbound cash vials across 50 states) and 89 primary-source 2027 US Medicaid/employer coverage policies (CC BY 4.0 CSV, keyless JSON API, and remote MCP server).
+
