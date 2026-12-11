@@ -63,6 +63,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Ottehr](https://github.com/masslight/ottehr) - Modular, Production-Ready, Open-Source EHR
   * [Ozone HIS](https://www.ozone-his.com) - The entreprise-grade integrated health information system built with OpenMRS 3
   * [Ripple](https://www.ripple.foundation) -  NHS-funded, community led initiative working towards an integrated Digital Care Record Platform.
+  * [SEKMET HIS](https://github.com/KaRamHelal/SEKMET_HIS) - Self-hosted, source-built bilingual (EN/AR RTL) hospital information system uniting OpenMRS 3, Odoo 17, SENAITE LIMS, Orthanc 1.13 PACS, Apache Superset 4, Keycloak 26, and OpenBao.
 
 ### Scribe
   * [OpenScribe](https://github.com/sammargolis/OpenScribe) - Open source, local-first medical scribe platform for recording clinical encounters, transcribing audio, and generating structured draft clinical notes.
