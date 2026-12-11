@@ -202,6 +202,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 ### Applications
   * [AirwayLab](https://github.com/airwaylab-app/airwaylab) - Browser-based airway analysis dashboard for PAP therapy users with flow limitation scoring, breathing pattern analysis, and oximetry metrics.
   * [CommCare HQ](https://github.com/dimagi/commcare-hq) - Server for CommCare, a mobile data collection platform for frontline health workers.
+  * [Human Rounds Turnos](https://github.com/visualpharm/human-rounds-turnos) - Appointment booking for public hospitals and primary care centers: online and WhatsApp booking, AI reading of referral orders, staff queue, HSI sync. AGPL-3.0.
   * [Intervention Engine](https://github.com/intervention-engine/ie) - Provides a web-application for data-driven team huddles.
   * [MedTimer](https://github.com/Futsch1/medTimer) - Medication reminder and tracking app for Android.
   * [OpenSRP FHIR Core](https://github.com/opensrp/fhircore) - Offline-capable Android app for community health workers, built on the Android FHIR SDK.
