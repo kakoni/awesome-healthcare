@@ -92,6 +92,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [DICOM Server](https://github.com/microsoft/dicom-server) - OSS Implementation of DICOMweb standard.
   * [DICOM Web Viewer](https://ivmartel.github.io/dwv/) - JavaScript/HTML5-based DICOM viewer with standard tools and a focus on supporting various screen sizes.
   * [Fiji](https://imagej.net/software/fiji/) - Open-source platform for biological-image analysis.
+  * [FLIP](https://github.com/londonaicentre/FLIP) - Federated learning platform for training and evaluating medical imaging AI models across hospitals without moving patient data, with NVIDIA FLARE and Flower backends.
   * [highdicom](https://github.com/ImagingDataCommons/highdicom) - High-level DICOM abstractions for Python, including segmentations, structured reports and annotations.
   * [Horos](https://github.com/horosproject/horos) - Medical image viewer.
   * [InVesalius](https://invesalius.github.io) - Open source software for reconstruction of computed tomography and magnetic ressonance images.
