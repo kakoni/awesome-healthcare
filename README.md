@@ -156,6 +156,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Android FHIR SDK](https://github.com/google/android-fhir) - The Android FHIR SDK 
   * [Archie](https://github.com/openehr/archie) - OpenEHR Library written in Java.
   * [Asymmetrik FHIR API Server](https://github.com/bluehalo/node-fhir-server-core) - A secure REST implementation for the HL7 FHIR Specification.
+  * [circadian-math](https://github.com/SalmaanRauf/circadian-math) - zero-dependency TypeScript/ESM library and MCP server for NOAA solar position, CIE S 026 melanopic EDI, caffeine clearance kinetics, light lamp inverse-square physics, and MCTQ social jetlag (MIT).
   * [Datamol](https://github.com/datamol-io/datamol) - Molecular Manipulation Made Easy. A light Python wrapper build on top of RDKit.
   * [dcmjs](https://github.com/dcmjs-org/dcmjs) - JavaScript implementation of DICOM manipulation.
   * [DCMTK](https://dicom.offis.de/dcmtk.php.en) - DICOM Toolkit.
