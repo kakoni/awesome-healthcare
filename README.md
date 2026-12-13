@@ -272,8 +272,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [IHRIS](https://www.ihris.org/toolkit-new/) - Health Information System for management of human resources for health.
   * [medspaCy](https://github.com/medspacy/medspacy) - Library for clinical NLP with spaCy.
   * [NPIData.net](https://npidata.net/api-docs/) - Unified REST JSON API and [bulk NPI/OIG CSV checker](https://npidata.net/tools/bulk-npi-checker/) combining CMS NPPES v2.1, Medicare PECOS ordering/referring eligibility, Part B utilization, and HHS OIG LEIE exclusion screening.
- 
-* [OpenMRS FHIR Analytics](https://github.com/google/fhir-data-pipes) - Pipeline tools for transforming OpenMRS data to FHIR-based analytics using Apache Beam.
+ * [OpenMRS FHIR Analytics](https://github.com/google/fhir-data-pipes) - Pipeline tools for transforming OpenMRS data to FHIR-based analytics using Apache Beam.
   * [OpenSAFELY](https://www.opensafely.org) - Secure analytics platform for Electronic Health Records in the NHS.
   * [Pathling](https://github.com/aehrc/pathling) - FHIR and clinical terminology analytics on Apache Spark.
   * [Snow Owl](https://github.com/b2ihealthcare/snow-owl) - Highly scalable, open source terminology server with revision-control capabilities and collaborative authoring platform features. 
