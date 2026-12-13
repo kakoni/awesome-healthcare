@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning) - Open CC-BY-4.0 catalog of deterministic neuro-symbolic clinical guidelines and WHO ATC drug-drug interaction KnowledgeModules (34,658 RDF triples, OTC decompositions, PHPT/NHPT rules) with verifiable provenance traces.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
