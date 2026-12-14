@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [US Online TRT Clinic Cash Prices](https://github.com/founden-bot/trt-clinic-prices) - CC BY 4.0 open dataset of dated cash prices, 12-month all-in totals, lab fees and 2027 cost benchmarks across 57 US online testosterone replacement therapy (TRT) clinics, archived on Zenodo.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
