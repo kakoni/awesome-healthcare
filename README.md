@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [Drug Plant Watch](https://plants.ghostreports.com/?utm_source=awesome-healthcare-kakoni-plants) - FDA inspections, 483 observations and recalls for drug manufacturing facilities.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
