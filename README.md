@@ -210,6 +210,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Simple](https://github.com/simpledotorg/) - For clinicians to track patients with high blood pressure.
   * [SORMAS](https://github.com/SORMAS-Foundation/SORMAS-Project) - Surveillance, outbreak response management and analysis system.
 
+* [Health Vietnam](https://healthvietnam.com/en/tools) - 16 free, browser-private clinical calculators (WHO Asia-Pacific BMI, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI lab unit converter) paired with an open 15-language evidence-based health directory.
 ### PHR
   * [AndroidAPS](https://github.com/nightscout/AndroidAPS) - Open source automated insulin delivery system for Android.
   * [HealthLocker](https://github.com/healthlocker/healthlocker) - Elixir-based personal health record.
