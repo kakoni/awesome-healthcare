@@ -302,6 +302,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) - Segmentation of more than 100 anatomical structures in CT and MR images.
 
 ### Compliance
+  * [au-health-ndis-ai-privacy](https://github.com/jeremy665/au-health-ndis-ai-privacy) - Zero-dependency MIT CLI and ES module for Australian healthcare and NDIS AI privacy screening (Privacy Act 1988 APP 3, APP 8, APP 1.7-1.9, TGA SaMD boundaries) and pre-inference Medicare/IHI/NDIS PII redaction.
   * [HealthStack](https://github.com/the-momentum/healthstack) - Terraform modules for secure and compliant healthcare infrastructure on AWS.
 
 ### Asset Management
