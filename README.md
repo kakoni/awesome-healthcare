@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [Drug Patent Expiration Tracker](https://cliffs.ghostreports.com/?utm_source=awesome-healthcare-kakoni-cliffs) - US drug patent expiration and exclusivity dates compiled from public FDA and USPTO records.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
