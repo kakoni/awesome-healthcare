@@ -280,6 +280,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Tuva](https://github.com/tuva-health/tuva-core) - Open source data model, data marts and data quality tests for claims and clinical data.
 
 ### Datasets
+  * [340B Register Watch](https://340b.ghostreports.com/?utm_source=awesome-healthcare-kakoni-340b) - 340B covered entities and contract pharmacies from the HRSA daily export, with changes.
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
 
 ### Design
