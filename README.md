@@ -225,6 +225,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Research
   * [admiral](https://github.com/pharmaverse/admiral) - R package from pharmaverse for creating ADaM clinical trial datasets.
+  * [FDA Biotech Catalyst Tracker](https://github.com/webinstudio-plugins/webin-mcp-starter-kits/tree/main/fda-biotech-catalyst-tracker) - MIT-licensed zero-dependency Python CLI and live API client for ClinicalTrials.gov v2 Phase 2/3 readouts, Drugs@FDA approvals, FAERS adverse events, Class I recalls, and SPL drug labels.
   * [i2b2](https://www.i2b2.org) - Research data warehouse.
   * [LabKey Server](https://www.labkey.com/products-services/labkey-server/) - Platform for Translational Research.
   * [LibreClinica](https://github.com/reliatec-gmbh/LibreClinica) - Electronic data capture for clinical trials, community successor of OpenClinica.
