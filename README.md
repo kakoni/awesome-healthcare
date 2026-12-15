@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [UK Hospital Car Parking Prices](https://visitinghospitals.com/data) - Open dataset (CC BY 4.0) of visitor car parking prices and free parking rules at UK hospitals, each row with its source and checked date. Also on [GitHub](https://github.com/Caboose7463/uk-hospital-parking-prices).
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
