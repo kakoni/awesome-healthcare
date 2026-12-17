@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [U.S. Interstate Health-Profession Licensure Compacts](https://doi.org/10.5281/zenodo.25232227) - Open dataset of official-source status for six U.S. licensure compacts (nursing NLC, PSYPACT, counseling, social work, PT, IMLC) across 50 states + DC. JSON, CC BY 4.0; checker at [compactindex.com](https://compactindex.com).
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
