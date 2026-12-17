@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [NYC Healthcare Prices 2026](https://github.com/apenugon/nyc-healthcare-prices-2026) - Open CC BY 4.0 CSV/JSON dataset and Rust MCP CLI of 2026 negotiated rates across all 48 NYC hospitals and 8 major insurers from CMS Price Transparency MRFs & TiC files.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
