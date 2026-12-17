@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [England Care Home CQC Rating Age](https://github.com/amosWeiskopf/england-care-home-cqc-rating-age) - Open council-level CQC rating age, inherited ratings, and Food Standards Agency hygiene matches across all 14,876 care homes in all 152 English councils ([CareKeep](https://carekeep.co.uk/state-of-care-home-ratings/), DOI 10.5281/zenodo.25325710, OGL v3.0 / CC BY 4.0).
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
