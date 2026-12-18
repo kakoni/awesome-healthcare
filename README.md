@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [US Nursing Pay & Staffing Open Dataset](https://github.com/founden-bot/us-nursing-pay-and-staffing-data) - Public CSV datasets and read-only MCP endpoint ([NursingJobs.Now](https://nursingjobs.now/data)) covering CMS hospital nurse hourly wages, Nurse Licensure Compact (eNLC) state rules, and live US hospital nursing demand across 2,000+ employers (CC0/public, no registration required).
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
