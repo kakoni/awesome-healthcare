@@ -200,6 +200,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [TorchXRayVision](https://github.com/mlmed/torchxrayvision) - A library for chest X-ray datasets and models. Including pre-trained models.
 
 ### Applications
+  * [OpiCalc Clinical](https://www.opicalc.com/) - Clinical calculators, drug references and medication interaction checks. (Commercial Software)
   * [AirwayLab](https://github.com/airwaylab-app/airwaylab) - Browser-based airway analysis dashboard for PAP therapy users with flow limitation scoring, breathing pattern analysis, and oximetry metrics.
   * [CommCare HQ](https://github.com/dimagi/commcare-hq) - Server for CommCare, a mobile data collection platform for frontline health workers.
   * [Intervention Engine](https://github.com/intervention-engine/ie) - Provides a web-application for data-driven team huddles.
