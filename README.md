@@ -291,6 +291,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   
 ### Machine learning
   * [MedicalGPT](https://github.com/shibing624/MedicalGPT/blob/main/README_EN.md) - Training Your Own Medical GPT Model with ChatGPT Training Pipeline.
+  * [MedSAM](https://github.com/bowang-lab/MedSAM) - Foundation model for promptable medical image segmentation across imaging modalities, adapted from Segment Anything.
   * [MONAI](https://github.com/Project-MONAI/MONAI) - AI Toolkit for Healthcare Imaging.
   * [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) - Self-configuring deep learning framework for biomedical image segmentation.
   * [Odyssey](https://github.com/VectorInstitute/odyssey) - Interpretable foundation model of the patient clinical timeline for event forecasting and time-to-event prediction.
