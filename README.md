@@ -282,6 +282,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 ### Datasets
   * [GLP-1 Price Index (GLP1Prices.co)](https://github.com/founden-bot/glp1-price-index) - Open CC BY 4.0 monthly dataset and keyless JSON/MCP API of US cash prices for tirzepatide and semaglutide across 500+ providers plus 2027 US payer coverage decisions.
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [US Healthcare Posted Pay & Nursing Workforce Benchmarks](https://github.com/founden-bot/carejobs-nursing-pay-benchmarks-2027) - Open CC BY 4.0 datasets of employer-posted hourly wages across 649k+ live US nursing, LPN, therapy, and imaging roles from CareJobs.Now, benchmarked against BLS OEWS medians.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
