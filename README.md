@@ -280,6 +280,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Tuva](https://github.com/tuva-health/tuva-core) - Open source data model, data marts and data quality tests for claims and clinical data.
 
 ### Datasets
+  * [LabTestInsight Cash Price Index](https://labtestinsight.com/price-index/) - open CC BY 4.0 dataset (CSV and JSON API) of verified direct-to-consumer Quest Diagnostics and Labcorp self-pay blood test prices across U.S. lab providers.
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
 
 ### Design
