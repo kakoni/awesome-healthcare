@@ -126,6 +126,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [MISO](https://github.com/miso-lims/miso-lims) - Laboratory information management system for NGS sequencing centres.
   * [OpenELIS](https://openelis-global.org) - Laboratory Information System for Global Health.
   * [SENAITE](https://www.senaite.com) - Laboratory Information Management System.
+  * [vetlab-reconcile](https://github.com/jason11758/vetlab-reconcile) - Zero-dependency MIT CLI and library for reconciling veterinary reference-lab invoice CSVs (IDEXX, Antech, Zoetis) against PIMS billing exports.
 
 ### Frameworks
   * [API Server](https://github.com/smart-on-fhir/api-server) - FHIR Server to support patient- and clinician-facing apps.
