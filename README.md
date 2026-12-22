@@ -280,6 +280,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Tuva](https://github.com/tuva-health/tuva-core) - Open source data model, data marts and data quality tests for claims and clinical data.
 
 ### Datasets
+  * [AI Search Visibility Benchmarks 2026](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026) - Open CC-BY-4.0 benchmark dataset auditing 580 CMS NPI-verified U.S. dental and medical spa practices across ChatGPT, Perplexity, Gemini, and Google AI Overviews.
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
 
 ### Design
