@@ -278,6 +278,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Snowstorm](https://github.com/IHTSDO/snowstorm) - SNOMED International's SNOMED CT terminology server.
   * [Synthea Patient Generator](https://github.com/synthetichealth/synthea) - Synthetic patient generator that models the medical history of synthetic patients.
   * [Tuva](https://github.com/tuva-health/tuva-core) - Open source data model, data marts and data quality tests for claims and clinical data.
+  * [VerifiedDose MCP](https://github.com/verifieddose/verifieddose-mcp) - Read-only MCP server and open data (CC BY 4.0) on US GLP-1 telehealth cash prices, each with the date it was read.
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
