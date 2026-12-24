@@ -280,6 +280,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Tuva](https://github.com/tuva-health/tuva-core) - Open source data model, data marts and data quality tests for claims and clinical data.
 
 ### Datasets
+  * [T-Compare US Telehealth Price Index](https://www.t-compare.com/data) - open CC BY 4.0 dataset (CSV and JSON) of verified cash-pay prices from 54 U.S. telehealth clinics for TRT, enclomiphene, sermorelin and GLP-1 programs, archived at Zenodo (DOI 10.5281/zenodo.25399713).
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
 
 ### Design
