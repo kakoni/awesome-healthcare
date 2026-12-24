@@ -205,6 +205,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Intervention Engine](https://github.com/intervention-engine/ie) - Provides a web-application for data-driven team huddles.
   * [MedTimer](https://github.com/Futsch1/medTimer) - Medication reminder and tracking app for Android.
   * [OpenSRP FHIR Core](https://github.com/opensrp/fhircore) - Offline-capable Android app for community health workers, built on the Android FHIR SDK.
+  * [Panic Support](https://github.com/hasan2733/panic-support-website) - Open-source panic and anxiety support web app with panic mode, breathing and grounding exercises, CBT notes and nearby hospital finder. Live at anotherpanicattack.web.app.
   * [RCPCH Digital Growth Charts](https://growth.rcpch.ac.uk) - Open source Digital Growth Charts platform with API, CLI, Python package, React chart components.
   * [SMART Pediatric Growth Chart](https://github.com/smart-on-fhir/growth-chart-app) - Pediatric growth charts.
   * [Simple](https://github.com/simpledotorg/) - For clinicians to track patients with high blood pressure.
