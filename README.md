@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [Open regulatory datasets](https://github.com/legion-factory/open-regulatory-datasets) - Free CSV and JSON snapshots of public drug-regulatory data from the FDA Orange Book, FDA Paragraph IV list, FDA OPDP untitled letters, EDQM CEP certificates and EMA medicines and EPAR documents, with complete copies on Hugging Face.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
