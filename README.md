@@ -201,6 +201,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Applications
   * [AirwayLab](https://github.com/airwaylab-app/airwaylab) - Browser-based airway analysis dashboard for PAP therapy users with flow limitation scoring, breathing pattern analysis, and oximetry metrics.
+  * [Clear835](https://clear835.deepfundai.com/) - client-side X12 835 (005010X221A1) ERA parser and PLB/EFT reconciliation utility running in browser memory with `connect-src 'none'` (zero upload, no signup, synthetic zero-PHI sample files included; Commercial Software with open free preview).
   * [CommCare HQ](https://github.com/dimagi/commcare-hq) - Server for CommCare, a mobile data collection platform for frontline health workers.
   * [Intervention Engine](https://github.com/intervention-engine/ie) - Provides a web-application for data-driven team huddles.
   * [MedTimer](https://github.com/Futsch1/medTimer) - Medication reminder and tracking app for Android.
