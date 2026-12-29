@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [PoreLab INCI Comedogenic & Fungal-Acne Dataset](https://github.com/victorjones2027/inci-comedogenic-parser) - Open-source (MIT) cosmetic INCI parser and 912-ingredient reference dataset covering comedogenic ratings, Malassezia triggers, and pregnancy safety flags.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
