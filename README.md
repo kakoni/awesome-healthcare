@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [SI ↔ US Clinical Lab Unit Conversion Factors](https://github.com/yudyx75401811-alt/si-us-lab-unit-factors) - open MIT-licensed JSON and CSV dataset of 60 IUPAC/IFCC clinical chemistry SI to US unit conversion factors (FT4, FT3, HbA1c, renal, and lipid panels).
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
