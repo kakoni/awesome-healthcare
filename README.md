@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [Unfinity US Cash-Pay Blood Work & CPT Price Dataset](https://github.com/founden-bot/unfinity-bloodwork-mcp) - Open CC BY 4.0 dataset (493 verified self-pay quotes across 82 biomarkers and 19 US clinical labs with itemized draw fees, 54 CPT codes vs CMS Medicare CLFS, keyless JSON REST API, and [live price checker](https://unfinity.co/calculator)).
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
