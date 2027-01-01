@@ -216,6 +216,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Loop](https://github.com/LoopKit/Loop) - Automated insulin delivery app for iOS.
   * [Nightscout](https://github.com/nightscout/cgm-remote-monitor) - Web monitor for continuous glucose monitor data.
   * [OpenHealth](https://github.com/OpenHealthForAll/open-health) - Privacy-first AI health assistant that interprets personal health data (blood tests, checkups, family history, symptoms) with local LLM support via Ollama.
+  * [Renavela](https://moretea-lab.tech/en/shenbaobao/) - Private iPhone health log for peritoneal dialysis, hemodialysis, lab trends, and daily medications. (Commercial Software)
   * [Tidepool](https://github.com/tidepool-org) - Data platform to reduce the burden of Type 1 Diabetes.
   * [Trio](https://github.com/nightscout/Trio) - Automated insulin delivery system for iOS based on the OpenAPS algorithm.
   * [xDrip+](https://github.com/NightscoutFoundation/xDrip) - Android app for collecting and displaying continuous glucose monitor data.
