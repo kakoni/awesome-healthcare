@@ -225,7 +225,8 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Research
   * [admiral](https://github.com/pharmaverse/admiral) - R package from pharmaverse for creating ADaM clinical trial datasets.
-  * [i2b2](https://www.i2b2.org) - Research data warehouse.
+  * [healthcare-decision-intelligence](https://github.com/SabyasachiMS/healthcare-decision-intelligence) - open-source Python framework for healthcare resource allocation, adaptive Bayesian MMM, and oncology launch benchmarking on public CMS and FDA data.
+    * [i2b2](https://www.i2b2.org) - Research data warehouse.
   * [LabKey Server](https://www.labkey.com/products-services/labkey-server/) - Platform for Translational Research.
   * [LibreClinica](https://github.com/reliatec-gmbh/LibreClinica) - Electronic data capture for clinical trials, community successor of OpenClinica.
   * [OHDSI ATLAS](https://github.com/OHDSI/Atlas) - Web tool for observational research on OMOP CDM data.
